@@ -1,0 +1,25 @@
+{
+  "updated_at_utc": "2026-04-16T13:43:10.460208+00:00",
+  "source_file": "TB_corrige_annuel_v2(2).xlsx",
+  "sheet": "Feuil2",
+  "synthese": {
+    "ffb_t": {
+      "bolo": 13850.572,
+      "ottawa": 27188.34,
+      "okrouyo": 18267.52,
+      "total": 59306.432
+    },
+    "objectif_ffb_t": {
+      "bolo": 44616.0,
+      "ottawa": 51560.0,
+      "okrouyo": 36843.0,
+      "total": 133019.0
+    },
+    "real_obj_pct": {
+      "bolo": 0.3104,
+      "ottawa": 0.5273,
+      "okrouyo": 0.4958,
+      "total": 0.4458
+    }
+  }
+}
