@@ -1,17 +1,14 @@
 {
-  "updated_at_utc": "2026-04-16T14:45:58.887559+00:00",
-  "source_file": "TB_corrige_annuel_v2(2).xlsx",
-  "sheet": "Feuil2",
   "ffb_bolo": 13850.572,
   "ffb_ottawa": 27188.340000000004,
   "ffb_okrouyo": 18267.519999999997,
   "ffb_total": 59306.432,
-  "objectif_bolo": 44616,
-  "objectif_ottawa": 51560,
-  "objectif_okrouyo": 36843,
-  "objectif_total": 133019,
-  "real_obj_bolo": 0.31043957324726557,
-  "real_obj_ottawa": 0.5273145849495734,
-  "real_obj_okrouyo": 0.4958206443557798,
-  "real_obj_total": 0.4458493297949917
+  "objectif_bolo": 0.0,
+  "objectif_ottawa": 0.0,
+  "objectif_okrouyo": 0.0,
+  "objectif_total": 0.0,
+  "real_obj_bolo": null,
+  "real_obj_ottawa": null,
+  "real_obj_okrouyo": null,
+  "real_obj_total": null
 }
